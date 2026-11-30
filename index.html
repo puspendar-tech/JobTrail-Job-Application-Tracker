@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JobTrail keeps every job application, interview and offer in one calm place.">
+  <title>JobTrail | Job Application Tracker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a href="index.html" class="logo"><span class="logo-mark">J</span><span>JobTrail</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="login.html" id="nav-login">Log in</a>
+      <a href="login.html?mode=register" class="btn btn-dark btn-sm" id="nav-cta">Get started</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow"><b>●</b> Built for students and freshers</span>
+        <h1>Every application,<br>one <em>calm</em> place.</h1>
+        <p class="lead">Stop losing track of job applications in spreadsheets and old emails. JobTrail keeps each company, role, interview and offer organised, so you always know what to do next.</p>
+        <div class="hero-cta">
+          <a href="login.html?mode=register" class="btn btn-primary">Start tracking for free</a>
+          <a href="#how" class="btn btn-ghost">See how it works</a>
+        </div>
+        <div class="hero-note"><span>No install</span><span>Works on mobile</span><span>Data stays in your browser</span></div>
+      </div>
+
+      <!-- Small preview of the board, built with HTML + CSS -->
+      <div class="mock" aria-hidden="true">
+        <div class="mock-top"><i></i><i></i><i></i></div>
+        <div class="mock-cols">
+          <div class="mock-col">
+            <h4>Applied <span class="muted">3</span></h4>
+            <div class="mock-card"><b>Razorpay</b>Frontend Intern<br><span class="pill" data-status="Applied">Applied</span></div>
+            <div class="mock-card"><b>Swiggy</b>SDE 1<br><span class="pill" data-status="Applied">Applied</span></div>
+            <div class="mock-card"><b>Zoho</b>Web Developer<br><span class="pill" data-status="Applied">Applied</span></div>
+          </div>
+          <div class="mock-col">
+            <h4>Interview <span class="muted">2</span></h4>
+            <div class="mock-card"><b>Flipkart</b>UI Engineer<br><span class="pill" data-status="Interview">Round 2</span></div>
+            <div class="mock-card"><b>CRED</b>Design Intern<br><span class="pill" data-status="Interview">HR call</span></div>
+          </div>
+          <div class="mock-col">
+            <h4>Offer <span class="muted">1</span></h4>
+            <div class="mock-card"><b>Atlassian</b>SWE Intern<br><span class="pill" data-status="Offer">Offer</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-head">
+        <span class="kicker">Features</span>
+        <h2>Everything a job hunt needs, nothing it doesn't.</h2>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="10" rx="1"/><rect x="17" y="4" width="4" height="6" rx="1"/></svg></div>
+          <h3>Drag-and-drop board</h3>
+          <p>Move a card from Applied to Interview to Offer. The status updates as you drop it.</p>
+        </article>
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div>
+          <h3>Search and filter</h3>
+          <p>Find any company or role instantly, and filter by status or saved jobs.</p>
+        </article>
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg></div>
+          <h3>Saved jobs</h3>
+          <p>Star the roles you care about most and keep them one click away.</p>
+        </article>
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+          <h3>Progress at a glance</h3>
+          <p>See totals, response rate and your whole pipeline on one overview page.</p>
+        </article>
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>
+          <h3>Profile and resume</h3>
+          <p>Keep your skills, phone and resume link ready for every application form.</p>
+        </article>
+        <article class="feature">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></div>
+          <h3>Admin moderation</h3>
+          <p>An admin panel to block accounts and remove spam entries keeps the platform clean.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="section-head">
+        <span class="kicker">How it works</span>
+        <h2>Three steps from chaos to clarity.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>Create your account</h3><p>Register with your email and fill in your profile and resume link.</p></div>
+        <div class="step"><h3>Add applications</h3><p>Save each job with company, role, date, link and notes as you apply.</p></div>
+        <div class="step"><h3>Track every stage</h3><p>Move jobs through the pipeline and watch your progress grow.</p></div>
+      </div>
+      <div class="flow" aria-label="Application stages">
+        <span class="pill" data-status="Wishlist">Wishlist</span><span class="arrow">→</span>
+        <span class="pill" data-status="Applied">Applied</span><span class="arrow">→</span>
+        <span class="pill" data-status="Interview">Interview</span><span class="arrow">→</span>
+        <span class="pill" data-status="Offer">Offer</span>
+        <span class="muted">or</span>
+        <span class="pill" data-status="Rejected">Rejected</span>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <h2>Your next offer is easier to land when nothing slips.</h2>
+      <a href="login.html?mode=register" class="btn btn-primary">Create free account</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="logo"><span class="logo-mark">J</span>JobTrail</span>
+    <span>Made with HTML, CSS and JavaScript · CSE326 project</span>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>
+    // Add a border to the nav once the page is scrolled
+    window.addEventListener('scroll', () => {
+      document.getElementById('nav').classList.toggle('scrolled', window.scrollY > 10);
+    });
+
+    // If already logged in, the nav button goes straight to the app
+    const user = currentUser();
+    if (user) {
+      document.getElementById('nav-login').hidden = true;
+      const cta = document.getElementById('nav-cta');
+      cta.textContent = 'Open dashboard';
+      cta.href = user.role === 'admin' ? 'admin.html' : 'dashboard.html';
+    }
+  </script>
+</body>
+</html>
